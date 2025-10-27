@@ -1,0 +1,59 @@
+<Gepg>
+  <billSubReq>
+    <BillHdr>
+      <ReqId>SP1750428193075</ReqId>
+      <SpGrpCode>SP99400</SpGrpCode>
+      <SysCode>TTEMESA003</SysCode>
+      <BillTyp>1</BillTyp>
+      <PayTyp>1</PayTyp>
+      <GrpBillId>string</GrpBillId>
+    </BillHdr>
+
+    <BillDtls>
+      <BillDtl>
+        <BillId>NEMC-20250620-1</BillId>
+        <SpCode>string</SpCode>
+        <CollCentCode>CC1014000119400</CollCentCode>
+        <BillDesc>Testing</BillDesc>
+        <CustTin></CustTin>
+        <CustId></CustId>
+        <CustIdTyp>1</CustIdTyp>
+        <CustAccnt></CustAccnt>
+        <CustName>string</CustName>
+        <CustCellNum></CustCellNum>
+        <CustEmail>mnokotem@gmail.com</CustEmail>
+        <BillGenDt>2025-06-20T09:54:17.286</BillGenDt>
+        <BillExprDt>2025-07-20</BillExprDt>
+        <BillGenBy>System</BillGenBy>
+        <BillApprBy>System</BillApprBy>
+        <BillAmt>10000.00</BillAmt>
+        <BillEqvAmt>10000.00</BillEqvAmt>
+        <MinPayAmt>0.00</MinPayAmt>
+        <Ccy>TZS</Ccy>
+        <ExchRate>1.00</ExchRate>
+        <BillPayOpt>0</BillPayOpt>
+        <PayPlan>0</PayPlan>
+        <PayLimTyp>0</PayLimTyp>
+        <PayLimAmt>0.00</PayLimAmt>
+        <CollPsp>string</CollPsp>
+
+        <BillItems>
+          <BillItem>
+            <RefBillId>NEMC-20250620-1</RefBillId>
+            <SubSpCode>3001</SubSpCode>
+            <GfsCode>1403541</GfsCode>
+            <BillItemRef>NEMC-20250620-1</BillItemRef>
+            <UseItemRefOnPay>N</UseItemRefOnPay>
+            <BillItemAmt>10000.00</BillItemAmt>
+            <BillItemEqvAmt>10000.00</BillItemEqvAmt>
+            <CollSp>string</CollSp>
+          </BillItem>
+        </BillItems>
+      </BillDtl>
+    </BillDtls>
+  </billSubReq>
+
+  <signature>
+    fWD3KlawyqyuOgyJo1rGxpuGthQlfceyTk8/5kEqd7gC/ZXxdCxzfArn8sNv2e6HUquNHlyAGiRh8jXbP+VRwcHEZTShNV2XzJ/y2wLyVwfWRc6Sb3KaS3oPhUXTSh4SyIhdxDnIbLxrhsQlrBy2myv21ZGM9aYsLHXZ7k08bHzJGzsLd5wHzd9v8btySXavNJbQoaoniOpKm6Vw9uCartvHsWQkPzV0myyAmiI6hW91u9OHsVBJUjL5Gg4/ydk6xhWIM7Wrlw1KLlHxxqgVSCBmZKsC85F8VZTRzOZCfvGo27GvboQzp7XftaEnVs94RFt0Ehj4ZCUBxV0DdaRlnw==
+  </signature>
+</Gepg>
